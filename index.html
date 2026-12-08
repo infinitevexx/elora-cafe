@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÉLORA-Specialty Coffee</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">ÉLORA</div>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+            ☰
+        </button>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#ourstory">Our Story</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#visitus">Visit Us</a>
+        </div>
+    </nav>
+    <section class="hero" id="home">
+        <h1>ÉLORA</h1>
+        <p>The Art of Specialty Coffee.</p>
+        <button class="menu-btn" id="menuBtn">Explore Menu</button>
+    </section>
+
+    <section class="story reveal" id="ourstory">
+
+        <div class="story-text">
+            <h2>Our Story</h2>
+            <p>At ÉLORA, coffee is more than a drink. It is a ritual, a moment of calm, and an expression of simplicity.
+            </p>
+        </div>
+        <div class="story-image"></div>
+    </section>
+
+    <section class="menu-section reveal" id="menu">
+        <h2>Our Menu</h2>
+        <p>Carefully crafted. Simply exceptional.</p>
+        <div class="menu-grid">
+            <div class="menu-card">
+                <img src="espresso.png" alt="Espresso coffee">
+                <h3>Espresso</h3>
+                <p>Rich, bold and perfectly balanced.</p>
+                <span class="price">€2.50</span>
+            </div>
+            <div class="menu-card">
+                <img src="cappuccino.png" alt="Cappuccino">
+                <h3>Cappuccino</h3>
+                <p>Smooth espresso with silky milk foam.</p>
+                <span class="price">€3.50</span>
+            </div>
+            <div class="menu-card">
+                <img src="flatwhite.png" alt="Flatwhite">
+                <h3>Flat White</h3>
+                <p>Double espresso with velvety steamed milk.</p>
+                <span class="price">€4.00</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section reveal" id="gallery">
+        <h2>Our Space</h2>
+        <p>Designed for moments of calm.</p>
+        <div class="gallery-grid">
+            <img src="gallery1.png" alt="interior">
+            <img src="gallery2.png" alt="coffee making">
+            <img src="gallery3.png" alt=" ceramics">
+
+        </div>
+    </section>
+    <section class="visit-section reveal" id="visitus">
+        <h2>Visit Us</h2>
+        <p>Your daily escape from the ordinary.</p>
+        <div class="visit-grid">
+            <div class="visit-card">
+                <h3>Location</h3>
+                <p>Seongsu-dong, Seoul, South Korea</p>
+            </div>
+            <div class="visit-card">
+                <h3> Opening Hours</h3>
+                <p>Mon–Sun: 08:00–20:00</p>
+            </div>
+            <div class="visit-card">
+                <h3>Contact</h3>
+                <p>info@elora.studio</p>
+            </div>
+        </div>
+
+
+
+
+    </section>
+
+    <footer class="footer reveal">
+        <h2>ÉLORA</h2>
+        <p>The Art of Specialty Coffee.</p>
+        <p class="copyright">© 2026 ÉLORA. All rights reserved.</p>
+    </footer>
+    <div class="lightbox" id="lightbox">
+        <button class="close-lightbox" id="closeLightbox" aria-label="Close image">&times;</button>
+        <img id="lightboxImage" alt="Enlarged gallery image">
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
